@@ -108,7 +108,7 @@
           const name = baseName(p);
           const ext = (name.split('.').pop() || 'DOC').toUpperCase();
           return `
-          <a href="${esc(p)}" target="_blank" rel="noopener noreferrer" class="attach-doc-card" download>
+          <a href="${esc(p)}" target="_blank" rel="noopener noreferrer" class="attach-doc-card">
             <span class="attach-doc-ext">${esc(ext)}</span>
             <span class="attach-doc-name">${esc(name)}</span>
             // ${ICON_DOWNLOAD}
