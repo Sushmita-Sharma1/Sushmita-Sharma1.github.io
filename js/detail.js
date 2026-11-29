@@ -111,7 +111,7 @@
           <a href="${esc(p)}" target="_blank" rel="noopener noreferrer" class="attach-doc-card" download>
             <span class="attach-doc-ext">${esc(ext)}</span>
             <span class="attach-doc-name">${esc(name)}</span>
-            ${ICON_DOWNLOAD}
+            // ${ICON_DOWNLOAD}
           </a>`;
         }).join('')}
       </div>` : '';
