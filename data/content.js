@@ -21,7 +21,7 @@ window.SITE_CONTENT = {
       "videoPath": "media/videos/bank--.mp4"
     },
     {
-      "slug": "root-cause-recurring-issues",
+      "slug": "customer-review-and-satisfaction-analysis",
       "title": "Sephora Customer Satisfaction Analysis",
       "summary": "Analysed Sephora product and review data to uncover what drives ratings, recommendations, and customer engagement across brands, categories, and skin-type segments.",
       "tags": [
