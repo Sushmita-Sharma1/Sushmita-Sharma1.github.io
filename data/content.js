@@ -200,6 +200,28 @@ window.SITE_CONTENT = {
       "attachments": [
         "media/docs/Excel_Data_Analysis_Notes__1_.pdf"
       ]
+    },
+    {
+      "slug": "sql-notes-for-data-analysis",
+      "title": "SQL Notes for Data Analysis",
+      "summary": "Short, practical SQL notes covering the queries and patterns I actually use for data analysis. Everything uses two simple sample tables (`Customers` and `Orders`) so the examples are easy to follow.",
+      "tags": [
+        "SQL",
+        "PostgreSQL",
+        "Window Functions",
+        "JOINS",
+        "HAVING",
+        "GROUP BY",
+        "CTEs",
+        "LAG",
+        "LEAD",
+        "RANK"
+      ],
+      "date": "2026-12-17",
+      "body": "## What's inside\n\n* Basics, `SELECT`, `DISTINCT`, `WHERE`, `ORDER BY`, `LIMIT`, and NULL handling (`IS NULL`, `COALESCE`)\n* Aggregations (`COUNT`, `SUM`, `AVG`, `MIN`, `MAX`), `GROUP BY`, `HAVING`, and `CASE WHEN`\n* Joins (`INNER`, `LEFT`, `RIGHT`, `FULL OUTER`) and finding unmatched rows\n* Subqueries and CTEs (`WITH`)\n* Window functions (`ROW_NUMBER`, `RANK`, `DENSE_RANK`, `LAG`, `LEAD`)\n* Text and date functions, common business queries, execution order, common mistakes, and a quick workflow for solving analysis questions\n\n## Files\n\n* `sql_notes_data_analysis.pdf` — printable notes\n\n## Sample tables\n\n* `Customers` (`customer_id`, `customer_name`, `city`)\n* `Orders` (`order_id`, `customer_id`, `order_date`, `amount`, `status`)\n```[cite: 1, 2, 3, 4]",
+      "attachments": [
+        "media/docs/SQL_Notes_for_Data_Analysis.pdf"
+      ]
     }
   ]
 };
