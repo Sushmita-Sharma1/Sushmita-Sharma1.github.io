@@ -222,6 +222,27 @@ window.SITE_CONTENT = {
       "attachments": [
         "media/docs/SQL_Notes_for_Data_Analysis.pdf"
       ]
+    },
+    {
+      "slug": "python-notes-for-data-analysis",
+      "title": "Python Notes for Data Analysis",
+      "summary": "Short, practical Python notes covering the libraries I actually use for data analysis: NumPy, Pandas, Matplotlib, and Seaborn.",
+      "tags": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Seaborn",
+        "Matplotlib",
+        "pyplot",
+        "Jupyter Notebook",
+        "Data Cleaning",
+        "EDA"
+      ],
+      "date": "2026-12-17",
+      "body": "## What's inside\n\n* **NumPy:** arrays, indexing, slicing, reshaping, and basic stats\n* **Pandas:** reading files, inspecting data, filtering, handling missing values, `groupby`, `merge`, `concat`, and quick cleaning tips\n* **Matplotlib:** line, bar, scatter, and histogram plots, plus labels, titles, and saving figures\n* **Seaborn:** quick statistical plots (`histplot`, `boxplot`, `barplot`, `scatterplot`, `heatmap`) and basic styling\n\n## Files\n\n* `python_notes_data_analysis.pdf` — printable notes",
+      "attachments": [
+        "media/docs/Python_Notes_for_Data_Analysis.pdf"
+      ]
     }
   ]
 };
