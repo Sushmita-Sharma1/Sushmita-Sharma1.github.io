@@ -96,7 +96,7 @@ window.SITE_CONTENT = {
     },
     {
       "slug": "multi-site-incident-msi-multi-technology-incident-mti-impact-analysis",
-      "title": "Multi-Site Incident (MSI) & Multi-Technology Incident (MTI) Impact Analysis",
+      "title": "Multi-Site Incident (MSI) & Multi-Technology Incident (MTI) Impact Analysis(Python)",
       "summary": "Python analysis of 2,500 telecom network incidents to find which multi-site (MSI) and multi-technology (MTI) faults cause the most downtime. Covers root cause, recurring faults, SLA, trend, RCA and re",
       "tags": [
         "Python",
