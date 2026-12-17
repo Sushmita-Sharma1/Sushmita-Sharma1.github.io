@@ -239,7 +239,7 @@ window.SITE_CONTENT = {
         "EDA"
       ],
       "date": "2026-12-17",
-      "body": "## What's inside\n\n* **NumPy:** arrays, indexing, slicing, reshaping, and basic stats\n* **Pandas:** reading files, inspecting data, filtering, handling missing values, `groupby`, `merge`, `concat`, and quick cleaning tips\n* **Matplotlib:** line, bar, scatter, and histogram plots, plus labels, titles, and saving figures\n* **Seaborn:** quick statistical plots (`histplot`, `boxplot`, `barplot`, `scatterplot`, `heatmap`) and basic styling\n\n## Files\n\n* `python_notes_data_analysis.pdf` — printable notes",
+      "body": "## What's inside\n\n* **NumPy:** arrays, indexing, slicing, reshaping, and basic stats\n* **Pandas:** reading files, inspecting data, filtering, handling missing values, `groupby`, `merge`, `concat`, and quick cleaning tips\n* **Matplotlib:** line, bar, scatter, and histogram plots, plus labels, titles, and saving figures\n* **Seaborn:** quick statistical plots (`histplot`, `boxplot`, `barplot`, `scatterplot`, `heatmap`) and basic styling\n\n## Files\n\n* `python_notes_data_analysis.pdf`",
       "attachments": [
         "media/docs/Python_Notes_for_Data_Analysis.pdf"
       ]
