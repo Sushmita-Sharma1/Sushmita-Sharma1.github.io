@@ -193,19 +193,25 @@ window.SITE_CONTENT = {
       "body": "Every month the same cleaning steps ate hours: filters, lookups, copy and paste across four tabs, and a manual check to make sure nothing had shifted.\n\n## What the Monthly Process Looked Like\n\nThe raw data came from a ticketing system export. Before any analysis could happen, I had to:\n\n- Standardise category and priority field values (free-text source, so the same category had six different spellings).\n- Calculate turnaround time, accounting for business hours only.\n- Flag SLA breaches based on thresholds that varied by priority level.\n- Join the clean data against a team-assignment lookup table.\n- Output a summary table and a breach detail list.\n\nAll of that took around three hours every single month.\n\n## What I Automated\n\n- **Category and priority normalization** using a regex-based mapping dictionary.\n- **Business-hours turnaround calculation** using Pandas date arithmetic and a custom working-hours function.\n- **SLA breach flagging** using a vectorized comparison against a threshold lookup.\n- **Team assignment join** using pd.merge replacing the VLOOKUP chain entirely.\n- **Output generation** summary CSV and breach detail file written automatically with a timestamp.\n\n## What Changed\n\nThe first run took about two days to build and test. By month two, the entire pipeline ran in under four minutes.\n\nTotal monthly time dropped by roughly 40% not because the script is magic, but because it removed all the repetitive mechanical steps and left only the judgement work: interpreting results, spotting anomalies, writing commentary.\n\n## The Rule I Took Away\n\nIf you do the same sequence of steps more than twice, write down the logic. If you do it monthly, automate it. The upfront cost is real the compounding return is much bigger."
     },
     {
-      "slug": "how-i-choose-the-right-chart",
-      "title": "How I Choose the Right Chart for Every Dataset",
-      "summary": "Bar, line, scatter, or heatmap? A practical decision framework for picking the chart type that communicates the point clearly not just the one that looks impressive.",
+      "slug": "how-i-choose-formula",
+      "title": "Excel Notes for Data Analysis",
+      "summary": "A collection of my Excel notes and practical examples for data analysis. These notes cover data cleaning, formulas, lookups, Pivot Tables, charts, Power Query, and basic statistical functions. Created",
       "tags": [
-        "Data Visualisation",
-        "Storytelling",
-        "Tableau",
-        "Power BI"
+        "Excel",
+        "SUM",
+        "AVERAGE",
+        "MEDIAN",
+        "MIN",
+        "MAX",
+        "VLOOKUPS",
+        "XLOOKUPS",
+        "SUMIF",
+        "COUNTIF"
       ],
       "date": "2026-08-15",
-      "body": "📊 Which chart should you use? Most beginners get this wrong.\n\nWhen I started in data, I picked charts because they looked nice. Over time I learned one simple rule:\n\n👉 The question decides the chart, not the other way round.\n\nSo I made a 2-page cheat sheet that I wish I had on day one. Swipe through the PDF to see:\n\n✅ My 4-step method to choose a chart\n✅ Which chart to use for comparing, trends, share of total, relationships and spread\n✅ A picture guide to the 6 charts I use most\n✅ Common mistakes to avoid (3D charts, too many pie slices, bars that don’t start at zero)\n✅ A quick cheat sheet and a 5-second test before you share any chart\n\nIt is written in simple English, so it works if you are new to data analytics.\n\n💬 Which chart do you use the most? Tell me in the comments.\n\n♻️ Repost if this can help someone who is learning data.\n💾 Save it for later.\n\n#DataAnalytics #DataVisualization #DataAnalyst #PowerBI #BusinessIntelligence #LearningInPublic #CareerInData",
+      "body": "Excel for Data Analysis – Notes & Practice\n\nI prepared these notes while learning and practising Excel for data analysis. The aim was to understand commonly used Excel functions and how they help in handling and analysing data.\n\nTopics Covered\n\n1. Data Preparation and Cleaning\n\nOrganising data in a proper table format.\n\nRemoving duplicates and extra spaces.\n\nHandling text and number formats.\n\nUsing TRIM, PROPER, UPPER, SUBSTITUTE and VALUE.\n\n2. Important Excel Formulas\n\nSUM, AVERAGE, MEDIAN, MIN, MAX.\n\nCOUNT and COUNTA.\n\nSUMIFS, COUNTIFS and AVERAGEIFS.\n\nIF, AND and IFERROR.\n\n3. Lookup and Text Functions\n\nXLOOKUP, VLOOKUP, INDEX and MATCH.\n\nLEFT, RIGHT, MID and LEN.\n\nCombining text using cell references.\n\n4. Data Analysis and Reporting\n\nSorting and filtering data.\n\nCreating Pivot Tables.\n\nUsing charts to compare values and identify trends.\n\nConditional Formatting to highlight important values.\n\n5. Advanced Excel Features\n\nUNIQUE, FILTER and SORT.\n\nPower Query for repeatable data cleaning.\n\nData Validation and Freeze Panes.\n\nBasic statistics using STDEV.S and PERCENTILE.INC.\n\n6. Practical Exercises\n\nCalculating total sales by city.\n\nCounting orders based on status.\n\nFinding the highest sales value.\n\nUsing formulas to answer simple business questions.\n\nMy Learning\n\nWhile practising these topics, I understood that Excel is not just about formulas. It is also about preparing data properly, asking the right questions, finding useful information and presenting results clearly.\n\nThese notes will serve as my quick reference during future data analysis projects and interview preparation.",
       "attachments": [
-        "media/docs/How_I_Choose_the_Right_Chart.pdf"
+        "media/docs/Excel_Data_Analysis_Notes__1_.pdf"
       ]
     }
   ]
