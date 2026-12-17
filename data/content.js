@@ -122,7 +122,7 @@ window.SITE_CONTENT = {
     },
     {
       "slug": "ran-fault-management-and-root-cause-analysis",
-      "title": "RAN Fault Management and Root Cause Analysis",
+      "title": "RAN Fault Management and Root Cause Analysis(Python)",
       "summary": "Power main cause of recurring outages, not radio. Current fixes address symptoms only. Preventive maintenance at critical sites remote monitoring",
       "tags": [
         "Python",
