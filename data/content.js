@@ -42,7 +42,8 @@ window.SITE_CONTENT = {
       "dashboardUrl": "https://public.tableau.com/app/profile/sushmita.sharma4479/viz/Book2_17854911495320/Story1?publish=yes",
       "videoPath": "media/videos/Screen_Recording_2026-10-28_124405.mp4",
       "attachments": [
-        "media/images/Screenshot_2026-10-28_142234.png"
+        "media/images/Screenshot_2026-10-28_142234.png",
+        "media/docs/Sephora_CSS_Case_Study.docx"
       ]
     },
     {
