@@ -84,23 +84,6 @@ window.SITE_CONTENT = {
       ]
     },
     {
-      "slug": "hr-attrition-analysis",
-      "title": "HR Employee Attrition Analysis Using Python and Power BI",
-      "summary": "Analysed employee attrition patterns across 1,470 records using Python EDA and Power BI dashboards, identifying overtime, income, and tenure as the top three predictors of voluntary exits.",
-      "tags": [
-        "Python",
-        "Pandas",
-        "Seaborn",
-        "Matplotlib",
-        "Power BI",
-        "DAX",
-        "HR Analytics",
-        "EDA"
-      ],
-      "date": "2026-09-10",
-      "body": "### Project Overview\n\nAnalyzed HR Employee Attrition dataset to understand why employees leave an organization and identify the key factors influencing employee retention. Explored employee satisfaction, salary, overtime, job roles, departments, and tenure to uncover attrition patterns and provide actionable recommendations for improving employee retention.\n\n### Dataset\n\n- Worked with 1,470 employee records and 35 attributes.\n- Analyzed an overall employee attrition rate of 16.1%.\n- Focused on job roles, departments, monthly income, job satisfaction, overtime, and years at the company.\n\n### Python – Exploratory Data Analysis (EDA)\n\n- Used Pandas to clean, explore, and prepare employee data for analysis.\n- Checked missing values, handled data types, and prepared categorical variables for analysis.\n- Used Matplotlib and Seaborn to create visualizations and explore employee attrition patterns.\n- Performed correlation analysis to identify factors associated with employee attrition.\n- Identified overtime, job satisfaction, monthly income, and years at the company as important factors linked to employee exits.\n\n### Power BI Dashboard\n\n- Developed an interactive, two-page HR analytics dashboard to track employee attrition and retention trends.\n- Created an overview page covering key HR metrics, attrition rates, and department-level analysis.\n- Built a detailed analysis page with job role, department, and employee satisfaction filters.\n- Created DAX measures to compare attrition rates, employee tenure, and average income between employees who left and those who stayed.\n- Used conditional formatting to highlight departments and job roles with higher attrition.\n\n### Key Findings\n\n- Employees working overtime showed approximately 3 times higher attrition compared to those who did not.\n- Sales Representatives recorded the highest attrition rate at 39.8%.\n- Employees in the lower income group had nearly twice the average company attrition rate.\n- Employees with less than 2 years of experience at the company accounted for 40% of total exits.\n- Employees with low job satisfaction had a 22.8% attrition rate, compared to employees with high satisfaction.\n\n### Business Recommendations\n\n- Monitor overtime patterns and introduce better workload management policies.\n- Review salary structures for entry-level employees and Sales Representatives.\n- Strengthen onboarding programmes and introduce regular 30-, 60-, and 90-day employee check-ins.\n- Focus on employee satisfaction and retention strategies in high-attrition departments.\n\n### Tools & Technologies\n\nPython | Pandas | NumPy | Matplotlib | Seaborn | Power BI | DAX | Exploratory Data Analysis (EDA)"
-    },
-    {
       "slug": "multi-site-incident-msi-multi-technology-incident-mti-impact-analysis",
       "title": "Multi-Site Incident (MSI) & Multi-Technology Incident (MTI) Impact Analysis(Python)",
       "summary": "Python analysis of 2,500 telecom network incidents to find which multi-site (MSI) and multi-technology (MTI) faults cause the most downtime. Covers root cause, recurring faults, SLA, trend, RCA and re",
