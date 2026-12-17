@@ -180,19 +180,6 @@ window.SITE_CONTENT = {
       ]
     },
     {
-      "slug": "replacing-spreadsheet-steps-with-pandas",
-      "title": "Replacing Manual Spreadsheet Steps with Pandas",
-      "summary": "Every month the same cleaning steps ate hours. Here is how I automated them with Python and cut monthly prep time by about 40%.",
-      "tags": [
-        "Python",
-        "Pandas",
-        "Automation",
-        "Data Cleaning"
-      ],
-      "date": "2026-01-12",
-      "body": "Every month the same cleaning steps ate hours: filters, lookups, copy and paste across four tabs, and a manual check to make sure nothing had shifted.\n\n## What the Monthly Process Looked Like\n\nThe raw data came from a ticketing system export. Before any analysis could happen, I had to:\n\n- Standardise category and priority field values (free-text source, so the same category had six different spellings).\n- Calculate turnaround time, accounting for business hours only.\n- Flag SLA breaches based on thresholds that varied by priority level.\n- Join the clean data against a team-assignment lookup table.\n- Output a summary table and a breach detail list.\n\nAll of that took around three hours every single month.\n\n## What I Automated\n\n- **Category and priority normalization** using a regex-based mapping dictionary.\n- **Business-hours turnaround calculation** using Pandas date arithmetic and a custom working-hours function.\n- **SLA breach flagging** using a vectorized comparison against a threshold lookup.\n- **Team assignment join** using pd.merge replacing the VLOOKUP chain entirely.\n- **Output generation** summary CSV and breach detail file written automatically with a timestamp.\n\n## What Changed\n\nThe first run took about two days to build and test. By month two, the entire pipeline ran in under four minutes.\n\nTotal monthly time dropped by roughly 40% not because the script is magic, but because it removed all the repetitive mechanical steps and left only the judgement work: interpreting results, spotting anomalies, writing commentary.\n\n## The Rule I Took Away\n\nIf you do the same sequence of steps more than twice, write down the logic. If you do it monthly, automate it. The upfront cost is real the compounding return is much bigger."
-    },
-    {
       "slug": "how-i-choose-formula",
       "title": "Excel Notes for Data Analysis",
       "summary": "A collection of my Excel notes and practical examples for data analysis. These notes cover data cleaning, formulas, lookups, Pivot Tables, charts, Power Query, and basic statistical functions. Created",
